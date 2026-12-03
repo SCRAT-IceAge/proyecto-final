@@ -1,6 +1,6 @@
 import { obtenerCarrito } from "./storage.js"
 import { eliminarProducto, vaciarCarrito } from "./funcionesCarrito"
-import { actualizarContador } from ".ui/js"
+import { actualizarContador } from "./ui.js"
 
 const renderizarCarrito = () => {
 	const carrito = obtenerCarrito();

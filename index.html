@@ -15,11 +15,13 @@
 	<header>
 
 		<div class="div-logo"><a class="logo" href="./index.html">Logo</a></div>
+
 		<nav class="header-nav">
 			<ul>
 				<li><a href="./index.html">Inicio</a></li>
-				<li><a href="./paginas/carrito.html">Carrito</a></li>
 				<li><a href="./paginas/contacto.html">Contacto</a></li>
+					<!-- 👉 Agregar un link al carrito, con un ID para el contador -->
+				<li><a href="./paginas/carrito.html" class="carrito-icono">🛒<span id="contador-carrito"></span></a></li>
 			</ul>
 		</nav>
 
@@ -35,9 +37,10 @@
 
 		<section>
 			<h2 class="titulo-productos text-secondary">PRODUCTOOOOOOOOS!!!!!</h2>
-			<div class="contenedor-tarjetas">
+				<!-- 👉 Agregar un ID al div, ahora lo necesitamos -->
+			<div id="contenedor-tarjetas" class="contenedor-tarjetas">
 
-				<article class="card text-dark">
+				<!-- <article class="card text-dark">
 					<img src="./img/productos/producto1.jpg" alt="1" width="300">
 				
 					<h3 class="text-dark">Producto 1</h3>
@@ -68,7 +71,7 @@
 					<p class="text-dark">Texto Descriptivo</p>
 					<p class="text-dark">Precio</p>
 					<button class="btn bg-secondary text-dark">Agregar al carrito</button>
-				</article>
+				</article> -->
 
 			</div>
 		</section>
@@ -76,7 +79,7 @@
 
 	</main>
 	<footer>OJAOIFNOAISFNOAINSFOIANF
-		<p>Sitio de mierda</p>
+		<p>Sitio mejorado</p>
 		<nav>
 			<ul class="footer-list">
 				<li>
@@ -86,6 +89,14 @@
 			</ul>
 		</nav>
 	</footer>
+	<!-- 👉 Agregar type module y enlace al index.js -->
+	<script src="./js/index.js" type="module"></script>
 </body>
 
 </html>
+
+	<!-- 👉 3 cambios en el index HTML
+		23
+		40
+		92
+	-->

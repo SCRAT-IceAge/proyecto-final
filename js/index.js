@@ -1,4 +1,6 @@
-import { obtenerCarrito, actualizarContador, agregarAlCarrito } from "./carrito.js";
+import { obtenerCarrito } from "./storage.js";
+import { agregarAlCarrito } from "./funcionesCarrito.js";
+import { actualizarContador } from "./ui.js";
 
 //Fx que renderiza tarjeta de producto
 const renderizarProductos = () => {
@@ -17,7 +19,7 @@ const renderizarProductos = () => {
 			img.alt = producto.nombre;
 
 			const titulo = document.createElement("h3");
-			titulo.textContent = `$${producto.precio}`;
+			titulo.textContent = producto.nombre;
 
 			const precio = document.createElement("p");
 			precio.textContent = `$${producto.precio}`;
